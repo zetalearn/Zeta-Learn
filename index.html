@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZetaLearn | Desarrollo Web, Software y Asesorías</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Navegación -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Zeta<span>Learn</span></a>
+      <nav class="nav-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#academia">Cursos</a>
+        <a href="#contacto" class="btn btn-primary btn-sm">Cotizar proyecto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Desarrollo de Software & Formación Técnica</span>
+        <h1>Soluciones web y sistemas a medida para impulsar tus ideas</h1>
+        <p>
+          Ayudo a emprendedores, pequeños negocios y estudiantes a construir páginas web,
+          aplicaciones funcionales, bases de datos bien estructuradas y proyectos sólidos con
+          acompañamiento técnico claro.
+        </p>
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn btn-primary">Explorar proyectos</a>
+          <a href="#servicios" class="btn btn-outline">Ver servicios</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Stack Tecnológico</h3>
+        <div class="tech-tags">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>React</span>
+          <span>Node.js</span>
+          <span>SQL</span>
+        </div>
+        <p class="hero-note">
+          Código limpio, arquitectura escalable y comunicación directa en cada etapa del desarrollo.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Servicios de Programación</h2>
+        <p>Soluciones adaptadas a la etapa de tu proyecto o negocio.</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <h3>Páginas Web</h3>
+          <p>Sitios informativos, landing pages y portafolios rápidos, responsivos y optimizados para presentar tu negocio con profesionalismo.</p>
+        </article>
+        <article class="card">
+          <h3>Aplicaciones Web</h3>
+          <p>Sistemas interactivos a medida con React y Node.js para digitalizar procesos, gestionar clientes o automatizar tareas.</p>
+        </article>
+        <article class="card">
+          <h3>Bases de Datos</h3>
+          <p>Diseño, modelado, consultas optimizadas y mantenimiento en SQL para mantener tu información segura y bien organizada.</p>
+        </article>
+        <article class="card">
+          <h3>Asesorías Técnicas</h3>
+          <p>Acompañamiento 1 a 1 para estudiantes y emprendedores: revisión de código, lógica de programación y arquitectura de proyectos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section id="proyectos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Proyectos y Desarrollo</h2>
+        <p>Un vistazo a los sistemas y aplicaciones que voy construyendo en ZetaLearn.</p>
+      </div>
+
+    <!-- Filtros -->
+      <div class="filters" id="project-filters">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="web">Aplicaciones Web</button>
+        <button class="filter-btn" data-filter="beta">En Beta</button>
+      </div>
+
+      <!-- Contenedor dinámico desde js/data.js -->
+      <div class="projects-grid" id="projects-container"></div>
+    </div>
+  </section>
+
+  <!-- Próximamente Cursos -->
+  <section id="academia" class="section bg-navy">
+    <div class="container academy-box">
+      <div>
+        <span class="badge badge-light">Próximamente</span>
+        <h2>Academia ZetaLearn</h2>
+        <p>
+          Estoy preparando cursos prácticos sobre desarrollo web, JavaScript, Node.js y bases de datos SQL
+          pensados para aprender construyendo proyectos reales desde cero.
+        </p>
+      </div>
+      <a href="#contacto" class="btn btn-white">Avísame al lanzar</a>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="section">
+    <div class="container contact-grid">
+      <div>
+        <h2>¿Tienes una idea o necesitas apoyo técnico?</h2>
+        <p>
+          Cuéntame qué deseas construir o en qué tema necesitas asesoría y te responderé con una propuesta clara.
+        </p>
+        <ul class="contact-list">
+          <li><strong>Enfoque:</strong> Emprendedores, negocios y estudiantes</li>
+          <li><strong>Modalidad:</strong> Desarrollo por proyecto o sesiones de asesoría</li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <label>
+          Nombre
+          <input type="text" name="nombre" placeholder="Tu nombre" required />
+        </label>
+        <label>
+          Correo electrónico
+          <input type="email" name="email" placeholder="tu@correo.com" required />
+        </label>
+        <label>
+          Servicio de interés
+          <select name="servicio">
+            <option value="Página Web">Página Web</option>
+            <option value="Aplicación Web">Aplicación Web</option>
+            <option value="Base de Datos">Base de Datos</option>
+            <option value="Asesoría">Asesoría Técnica</option>
+            <option value="Lista de espera Cursos">Información sobre Cursos</option>
+          </select>
+        </label>
+        <label>
+          Mensaje
+          <textarea name="mensaje" rows="4" placeholder="Describe brevemente tu proyecto o consulta..." required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Enviar consulta</button>
+        <p id="form-status" class="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 ZetaLearn — Desarrollo Web, Software y Formación.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
